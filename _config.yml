@@ -45,9 +45,10 @@ local_search:
 # 是否显示 一言(hitokoto)
 hitokoto: true
 
-# 链接(可选:facebook,twitter,github,wechat,email)
+# 链接(可选:facebook,twitter,github,wechat,email,steam,bangumi)
 links:
-    steam: /
+    steam: https://steamcommunity.com/id/xHz233/
+    bangumi: https://bgm.tv/user/559454
     github: https://github.com/vaecebyZ
     email: mailto:vaeceby2@qq.com
   
