@@ -47,8 +47,8 @@ hitokoto: true
 
 # 链接(可选:facebook,twitter,github,wechat,email,steam,bangumi)
 links:
-    steam: https://steamcommunity.com/id/xHz233/
     bangumi: https://bgm.tv/user/559454
+    steam: https://steamcommunity.com/id/xHz233/
     github: https://github.com/vaecebyZ
     email: mailto:vaeceby2@qq.com
   
