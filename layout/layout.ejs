@@ -2,6 +2,15 @@
 <body class="loading">
     <span id="config-title" style="display:none"><%= config.title %></span>
     <div id="loader"></div>
+    <div class="loading-overlay" aria-hidden="true">
+        <div class="loading-overlay__container">
+            <% for (var i = 1; i <= 4; i++) { %>
+                <div class="loading-overlay__follow-point loading-overlay__follow-point--<%= i %>">›</div>
+                <div class="loading-overlay__circle loading-overlay__circle--<%= i %> loading-overlay__circle--approach"></div>
+                <div class="loading-overlay__circle loading-overlay__circle--<%= i %> loading-overlay__circle--hit"><%= i %></div>
+            <% } %>
+        </div>
+    </div>
     <%- body %>
 </body>
 <script src="/js/love.min.js"></script>
